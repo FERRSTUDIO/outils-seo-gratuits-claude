@@ -1,0 +1,10 @@
+# Rien de privé dans ce dépôt public
+.env
+.env.*
+*.pem
+*.key
+*.zip
+.claude/
+node_modules/
+.DS_Store
+Thumbs.db
