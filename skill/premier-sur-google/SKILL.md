@@ -1,6 +1,6 @@
 ---
 name: premier-sur-google
-description: Audit et plan SEO d'un site avec 10 outils gratuits (Google Search Console, Keyword Planner, Meeeters, Google Trends, AnswerThePublic, Ubersuggest, Screaming Frog, PageSpeed Insights, Test des résultats enrichis, Google Business Profile), étape par étape, jusqu'à un plan sur 30 jours. À utiliser quand on demande « premier sur Google », « audit SEO », « fais monter mon site », « plan SEO », ou qu'on donne une URL en demandant comment mieux se classer.
+description: Audit et plan SEO d'un site avec 10 outils gratuits (Google Search Console, Keyword Planner, Meeeters, Google Trends, AnswerThePublic, générateur de mots-clés Ahrefs, Screaming Frog, PageSpeed Insights, Test des résultats enrichis, Google Business Profile), étape par étape, jusqu'à un plan sur 30 jours. À utiliser quand on demande « premier sur Google », « audit SEO », « fais monter mon site », « plan SEO », ou qu'on donne une URL en demandant comment mieux se classer.
 ---
 
 # Premier sur Google
@@ -40,9 +40,9 @@ Capture ou CSV de 5 termes sur 12 mois. Ce qui monte, ce qui baisse, le mois où
 
 Questions sur le mot-clé principal. Les 8 meilleures deviennent des H2 ou des questions de FAQ, chacune rattachée à une page.
 
-### 6. Ubersuggest
+### 6. Générateur de mots-clés Ahrefs
 
-Mots-clés avec difficulté. Garder ceux sous 30 qui collent à l'activité. Proposer une page pour ceux qui n'en ont pas.
+Sur https://ahrefs.com/fr/keyword-generator, choisir le pays. Mots-clés avec leur difficulté (KD). Garder ceux sous 30 qui collent à l'activité. Proposer une page pour ceux qui n'en ont pas.
 
 ### 7. Screaming Frog SEO Spider
 

@@ -26,7 +26,7 @@ Installer le skill :
 | 3 | [Meeeters](https://www.meeeters.com/) | Des backlinks dofollow de sites de votre thème, et les brouillons d'articles qui les portent | Oui, sans carte : 3 brouillons et jusqu'à 3 backlinks par mois | Par son connecteur : lit le site et la Search Console, rédige l'article du mois avec son lien, vérifie le lien une fois en ligne |
 | 4 | [Google Trends](https://trends.google.com/) | Ce qui va monter | Oui | Compare jusqu'à 5 termes sur 12 mois et repère la saison |
 | 5 | [AnswerThePublic](https://answerthepublic.com/) | Les questions que les gens tapent | Quelques recherches par jour | Transforme les questions en titres H2 et en FAQ |
-| 6 | [Ubersuggest](https://neilpatel.com/ubersuggest/) | Les mots-clés faciles | Version gratuite limitée | Garde ceux à faible difficulté |
+| 6 | [Générateur de mots-clés Ahrefs](https://ahrefs.com/fr/keyword-generator) | Les mots-clés faciles | Oui, sans abonnement | Garde ceux à faible difficulté |
 | 7 | [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/) | Ce qui est cassé : 404, redirections, titres en double | Oui, jusqu'à 500 URL | Lit l'export CSV et liste les corrections, page par page |
 | 8 | [PageSpeed Insights](https://pagespeed.web.dev/) | La vitesse, sur mobile d'abord | Oui (pour l'API, une clé Google gratuite évite les refus) | Appelle l'API (Claude Code) ou lit le rapport |
 | 9 | [Test des résultats enrichis](https://search.google.com/test/rich-results) | Les données structurées (étoiles, FAQ, prix) | Oui | Écrit le JSON-LD, vous le passez au test |
@@ -49,7 +49,7 @@ Le test des résultats enrichis valide votre balisage, il ne garantit pas l'affi
 ## Ce que Claude ne fait pas seul
 
 - Il n'a pas accès à votre Search Console sans export ni connecteur.
-- Keyword Planner, AnswerThePublic et Ubersuggest n'ont pas d'API gratuite : vous exportez le CSV, il le lit.
+- Keyword Planner, AnswerThePublic et le générateur Ahrefs n'ont pas d'API gratuite : vous exportez ou copiez la liste, il la lit.
 - Screaming Frog tourne sur votre ordinateur : vous lancez le crawl, vous exportez le CSV, Claude le lit.
 - Il ne publie rien. Vous gardez la main sur chaque page.
 

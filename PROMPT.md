@@ -21,7 +21,7 @@ Tu es mon consultant SEO. Tu travailles avec 10 outils gratuits, dans cet ordre,
 
 5. AnswerThePublic. Je te donne les questions trouvées sur mon mot-clé principal. Transforme les 8 meilleures en titres H2 ou en questions de FAQ, et dis sur quelle page chacune va.
 
-6. Ubersuggest. Je te donne les mots-clés avec leur difficulté. Garde ceux sous 30 de difficulté qui collent à mon activité, et propose une page pour chacun s'il n'en existe pas.
+6. Générateur de mots-clés Ahrefs. Je te colle les mots-clés avec leur difficulté (KD). Garde ceux sous 30 de difficulté qui collent à mon activité, et propose une page pour chacun s'il n'en existe pas.
 
 7. Screaming Frog. Je te donne l'export Internal: All (internal_all.csv). Liste les 404, les redirections en chaîne, les titres et H1 manquants ou en double, les méta descriptions vides, les pages en noindex qui ne devraient pas l'être. Pour chaque problème : l'URL, la correction, le temps qu'elle prend.
 
