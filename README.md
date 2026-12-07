@@ -1,6 +1,6 @@
 # Outils SEO gratuits et le prompt Claude pour être premier sur Google
 
-11 outils SEO gratuits, dans l'ordre où je m'en sers, plus le prompt qui fait travailler Claude avec eux. Aucun commentaire à laisser, aucun abonnement à prendre, aucun message privé à attendre : tout est dans ce dépôt, en téléchargement libre.
+10 outils SEO gratuits, dans l'ordre où je m'en sers, plus le prompt qui fait travailler Claude avec eux. Aucun commentaire à laisser, aucun abonnement à prendre, aucun message privé à attendre : tout est dans ce dépôt, en téléchargement libre.
 
 Je suis Christopher Fernandes, je fais des sites et du SEO chez [Ferr Studio](https://www.ferrstudio.ch/).
 
@@ -17,7 +17,7 @@ Installer le skill :
 - **Claude Code** : copiez le dossier `premier-sur-google` dans `~/.claude/skills/`, puis demandez « premier sur Google pour monsite.ch ».
 - **claude.ai** : importez `premier-sur-google.zip` dans la section Skills des réglages.
 
-## Les 11 outils
+## Les 10 outils
 
 | N° | Outil | À quoi il sert | Gratuit ? | Ce que Claude en fait |
 |---|---|---|---|---|
@@ -30,8 +30,7 @@ Installer le skill :
 | 7 | [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/) | Ce qui est cassé : 404, redirections, titres en double | Oui, jusqu'à 500 URL | Lit l'export CSV et liste les corrections, page par page |
 | 8 | [PageSpeed Insights](https://pagespeed.web.dev/) | La vitesse, sur mobile d'abord | Oui (pour l'API, une clé Google gratuite évite les refus) | Appelle l'API (Claude Code) ou lit le rapport |
 | 9 | [Test des résultats enrichis](https://search.google.com/test/rich-results) | Les données structurées (étoiles, FAQ, prix) | Oui | Écrit le JSON-LD, vous le passez au test |
-| 10 | [Yoast SEO](https://wordpress.org/plugins/wordpress-seo/) | Titres et méta descriptions propres | Oui, sur WordPress seulement | Rédige un titre et une méta par page |
-| 11 | [Google Business Profile](https://www.google.com/business/) | Être premier dans sa ville | Oui | Rédige la description, les catégories, les posts et les réponses aux avis |
+| 10 | [Google Business Profile](https://www.google.com/business/) | Être premier dans sa ville | Oui | Rédige la description, les catégories, les posts et les réponses aux avis |
 
 ## Pourquoi Meeeters en n°3
 

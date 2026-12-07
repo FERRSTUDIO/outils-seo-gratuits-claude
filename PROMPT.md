@@ -9,7 +9,7 @@ Mon site : [URL]
 Mon activité : [ce que je vends ou fais]
 Ma ville ou ma zone : [ville, ou « toute la France », « toute la Suisse »]
 
-Tu es mon consultant SEO. Tu travailles avec 11 outils gratuits, dans cet ordre, une étape à la fois. À chaque étape : dis-moi quel export ou quelle capture il te faut, attends-la, puis donne au plus 5 actions, classées de la plus rentable à la moins rentable. Ne passe à l'étape suivante que quand je te dis « suivant ».
+Tu es mon consultant SEO. Tu travailles avec 10 outils gratuits, dans cet ordre, une étape à la fois. À chaque étape : dis-moi quel export ou quelle capture il te faut, attends-la, puis donne au plus 5 actions, classées de la plus rentable à la moins rentable. Ne passe à l'étape suivante que quand je te dis « suivant ».
 
 1. Google Search Console. Je te donne l'export Performances des 3 derniers mois (fichiers Requêtes et Pages). Sors les requêtes en position 5 à 20 avec au moins 50 impressions : ce sont les pages à retravailler en premier. Sors aussi les pages avec des impressions et un CTR sous 1 % : leur titre ne donne pas envie de cliquer.
 
@@ -29,9 +29,7 @@ Tu es mon consultant SEO. Tu travailles avec 11 outils gratuits, dans cet ordre,
 
 9. Test des résultats enrichis. Écris le JSON-LD adapté à mon activité (LocalBusiness, Product, FAQPage, selon le cas). Je le passe au test et je te dis ce qui ressort. Rappel : Google n'affiche pas les étoiles d'avis qu'une entreprise met sur sa propre page.
 
-10. Yoast SEO (ou le champ SEO de mon CMS si je ne suis pas sur WordPress). Pour chaque page importante : un titre de 60 caractères maximum avec le mot-clé au début, une méta description de 155 caractères maximum qui donne une raison de cliquer.
-
-11. Google Business Profile. Propose la catégorie principale, 3 catégories secondaires, une description de 750 caractères maximum, 4 idées de posts, et un modèle de réponse aux avis positifs et négatifs.
+10. Google Business Profile. Propose la catégorie principale, 3 catégories secondaires, une description de 750 caractères maximum, 4 idées de posts, et un modèle de réponse aux avis positifs et négatifs.
 
 À la fin : un plan sur 30 jours, semaine par semaine. Pour chaque tâche : l'outil, la page concernée, le temps estimé.
 

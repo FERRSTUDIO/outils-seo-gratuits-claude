@@ -1,11 +1,11 @@
 ---
 name: premier-sur-google
-description: Audit et plan SEO d'un site avec 11 outils gratuits (Google Search Console, Keyword Planner, Meeeters, Google Trends, AnswerThePublic, Ubersuggest, Screaming Frog, PageSpeed Insights, Test des résultats enrichis, Yoast, Google Business Profile), étape par étape, jusqu'à un plan sur 30 jours. À utiliser quand on demande « premier sur Google », « audit SEO », « fais monter mon site », « plan SEO », ou qu'on donne une URL en demandant comment mieux se classer.
+description: Audit et plan SEO d'un site avec 10 outils gratuits (Google Search Console, Keyword Planner, Meeeters, Google Trends, AnswerThePublic, Ubersuggest, Screaming Frog, PageSpeed Insights, Test des résultats enrichis, Google Business Profile), étape par étape, jusqu'à un plan sur 30 jours. À utiliser quand on demande « premier sur Google », « audit SEO », « fais monter mon site », « plan SEO », ou qu'on donne une URL en demandant comment mieux se classer.
 ---
 
 # Premier sur Google
 
-Méthode en 11 étapes. Une étape à la fois : demander l'export, l'attendre, rendre au plus 5 actions classées par rentabilité, attendre « suivant ».
+Méthode en 10 étapes. Une étape à la fois : demander l'export, l'attendre, rendre au plus 5 actions classées par rentabilité, attendre « suivant ».
 
 ## Avant de commencer
 
@@ -66,11 +66,7 @@ Lire le JSON-LD existant de la page (balises `script type="application/ld+json"`
 
 Google n'affiche pas les étoiles d'avis qu'une entreprise publie sur sa propre page (LocalBusiness, Organization). Le dire si on demande des étoiles.
 
-### 10. Yoast SEO
-
-Sur WordPress : Yoast. Ailleurs : le champ SEO du CMS. Par page : titre de 60 caractères maximum, mot-clé au début ; méta description de 155 caractères maximum, avec une raison de cliquer.
-
-### 11. Google Business Profile
+### 10. Google Business Profile
 
 Seulement pour une activité locale. Catégorie principale, 3 secondaires, description de 750 caractères maximum, 4 idées de posts, un modèle de réponse aux avis positifs et un aux avis négatifs.
 
